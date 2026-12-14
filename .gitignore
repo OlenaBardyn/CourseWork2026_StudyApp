@@ -1,0 +1,41 @@
+*.iml
+.kotlin
+.gradle
+**/build/
+xcuserdata
+!src/**/build/
+local.properties
+.idea
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+node_modules/
+
+# Збірки застосунку
+*.exe
+*.msi
+*.apk
+*.aab
+*.dmg
+*.deb
+
+# Логи та тимчасові файли
+*.log
+*.tmp
+*.temp
+
+# Файли середовища з секретами
+.env
+*.env
+secrets.properties
+
+# Windows
+Thumbs.db
+desktop.ini
